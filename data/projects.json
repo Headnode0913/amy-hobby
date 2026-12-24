@@ -11,11 +11,35 @@
   "authCheck": {
     "v": 1,
     "iter": 200000,
-    "salt": "4EUS/3vcDcwscx2t6itOxg==",
-    "iv": "i4LcpCRrtCl0q5Yv",
-    "ct": "jGI1E+0z0aD2KSEjo6WixTLb5z7vwP4t8GRGm/cYbmliknlWeRCMcU14QXYgDcaunGLVDD2VHwbc"
+    "salt": "Mzrmxm3KZrzGGlxVO/N80A==",
+    "iv": "myru5WvKDdHUifeV",
+    "ct": "gkF7gKpoxgp/P9uJY2mUuaw4OvElyDm3Gq/5dFB0Sp4TuO3XK2vlqMU5QvzoqMXuqhf9EiqccCnG"
   },
   "projects": [
+    {
+      "id": "garmin-daily-report",
+      "title": "가민 데일리 리포트",
+      "category": "웹앱",
+      "summary": "Intervals.icu 2026 연동 주간 컨디션 리포트 및 계절 일러스트 데일리 포스터 달력 웹앱",
+      "tags": [
+        "가민",
+        "Intervals.icu",
+        "러닝",
+        "데일리리포트",
+        "Next.js",
+        "Vercel"
+      ],
+      "date": "2026-12",
+      "isPrivate": true,
+      "hasLiveUrl": true,
+      "encryptedPayload": {
+        "v": 1,
+        "iter": 200000,
+        "salt": "+sqslV3JtAgznU0MLp5T7g==",
+        "iv": "dqRxm0SPB78Dzt2u",
+        "ct": "D1BNRNmMdsD2XD/xvkVP6CyDjBiTF5+y5cXReZzlwGdwJ6IflrJewQhIr2EyttG58HMStCUYhTRvn0tYhY8RUUtGrshSLV/q+lN0NurnmYeVMuWKtiCC8azlt5wM15lVhXJZs6Lyu30w1u33Q/00MJtp3PFf8f+r925RXt9q8lfa9vmWvm0b8fUK6Q=="
+      }
+    },
     {
       "id": "python-30days",
       "title": "파이썬 30일 카드뉴스",
@@ -44,9 +68,9 @@
       "encryptedPayload": {
         "v": 1,
         "iter": 200000,
-        "salt": "ux0wAMS1+Ov9XhG+PYN84w==",
-        "iv": "tCunaP5XA4vxudjD",
-        "ct": "cjy+JUSZmeqgEokq104uzl6D2V2Na3AQ2/HbprXCNZb/kTNGmDggNOhF1Dilnwv010XatdGlJTFnbJLnjIY="
+        "salt": "5A7eLq0jN1DoqzfBIXvANg==",
+        "iv": "xWetIHqNslyWQe5h",
+        "ct": "GjYf3wN03bb1JYJ7bKfmrxL7yXyFSy6RIP0EW1SPp9Nzx2GaFtDbrUJGTVrSTpfrkmaJDdzRgg2w1qD8B44="
       }
     },
     {
@@ -64,9 +88,9 @@
       "encryptedPayload": {
         "v": 1,
         "iter": 200000,
-        "salt": "hbjQPJncoO45/9WEGTCyIQ==",
-        "iv": "ty+ZA76TvPuoZB6h",
-        "ct": "KJsesl/XP/6N/1pj0Lvtn/BlUs2xLsPn1v1q5S4jRv/faCDIxrhDn1tdEJD0RO1/+Bas5DnfnfOc0g=="
+        "salt": "ZB9qcR5Slsylh3ApqegNEQ==",
+        "iv": "Z3xaKm1JS3pb4X2d",
+        "ct": "lGg5mpRqovFcjAiHo4EbLyVkgOvNmDvS9GAFDL7g2pt2/AbtLzKeLAarbYjwP8Jq6zkOE3lj7YC5uw=="
       }
     },
     {
@@ -84,9 +108,9 @@
       "encryptedPayload": {
         "v": 1,
         "iter": 200000,
-        "salt": "gaDzkatJcPjO3G+yOKmUPg==",
-        "iv": "h756DuPCP7g4rJeW",
-        "ct": "pv136mHhu6KZqDpp+WH89FAB+diYYf0d+nZexFIUhJlQtSxU/ZxDHcB/yvtSM+Du3I/VL4H6/7ykWYhCriU="
+        "salt": "FMwwByLdivAfs78YkNUnKg==",
+        "iv": "4A7wIFSBGKpf6URH",
+        "ct": "KvKPsNty4fZmEczDSNWedgOPjeXdOvBMKcNBi93aIGiC10ygS/j+IFHXtfou/JPWLbc0NRc+ROSTXBufaHQ="
       }
     },
     {
@@ -104,9 +128,9 @@
       "encryptedPayload": {
         "v": 1,
         "iter": 200000,
-        "salt": "cpXcv7CFTqi1vCoDFb4a3A==",
-        "iv": "5DBeglMJZuTH5Vou",
-        "ct": "oxz7no7YdejIAUBWhFkXb3J0C4nIvCQgAk0OPjQEbPU5BZQm9h6zb8tD5L0qdneVz/hUY4yOS/kH0R40ac7Eu38="
+        "salt": "InY2Z5rGTJqMBuphRgZ1Ag==",
+        "iv": "UEt38b/AzgLeGEzO",
+        "ct": "nWIDU1EMcuT41PdmDvnOJEzVFeFjQfywbADP2LxE7OCe91Q+/oVxeu/L47kEuNiIEq5EAC6LDasILBk3xWkrsf0="
       }
     },
     {
@@ -124,9 +148,9 @@
       "encryptedPayload": {
         "v": 1,
         "iter": 200000,
-        "salt": "JjPuIIbvkli927GnuM6vUw==",
-        "iv": "D+LOwaGO6dPfrjnc",
-        "ct": "OuzF2fvJA2O4dPPHr8Oqt/mVV2luVBHmWbfamuHHIcrPPEH6v9eeKKM3X2NvmoJphLUrtx74cIJmqClzaxa3"
+        "salt": "3T6jJwVhonqjv1L6UjFZng==",
+        "iv": "XViOBeGwpRf0zV3Z",
+        "ct": "TOYivPEvUAxr1G84hVlH0SWERgZGsOfjQx83/804W36Jn91526atI6jZ05dnWeuXNS8Dz06YInu6huaTyH+x"
       }
     },
     {
@@ -144,9 +168,9 @@
       "encryptedPayload": {
         "v": 1,
         "iter": 200000,
-        "salt": "/hzkQJPuc5fp3hR9VgoD+A==",
-        "iv": "nl0N3izgjj3lpnHp",
-        "ct": "lt9GrxaysvVGW27yKLzZaLcBSWnAsosvHaGotcRWwVv6+JGddItjPfWfujicWcrdZ9GCn6qXS9ECTnhwit8sl0DIWt72B2dZBj3KwzsnnG1RswdYsSxh1wc="
+        "salt": "06CUuTowMDhHZ7b62g1K0A==",
+        "iv": "FKIvFhrFtq6aXHF6",
+        "ct": "ssdZkF2O9Yg5vd3J2SqCeoMAaAMkziCChE9BAF65kUhIsFdliH2PS9G4BE/mrTg0sEFGFPCWmVT//xqNerLtBwKspbao3wqOMShkgPaE8ZSyyHVbJXaM0/A="
       }
     },
     {
@@ -164,9 +188,9 @@
       "encryptedPayload": {
         "v": 1,
         "iter": 200000,
-        "salt": "3LgY9dWHG9AKpkd4zMbDKQ==",
-        "iv": "GUIq5xnCKy0Ti+ZI",
-        "ct": "vpvXRKWqrqV9xprTmTIzbxgqXSX7NiQpIy/3MrDKW+bMtKCZCtCgjWsl3rorzvjx80DqA/ZkJy/Mggy8bt0Gugf1JUNqF04zYsc+9MxBAQj5vUaH5b+7xXPHL+M="
+        "salt": "MEJ/ow03drvh3KD6vLR2yQ==",
+        "iv": "cJnSAlTAi6AIbLll",
+        "ct": "QeGMeCd3Pvj+HbFNBTJcsHEwdtflTx+e8mCTRYbPTtHBomPTLfRhS03cfE9VEHTpUAlT/ytIYTNj/L2GffU+zSnV0OvWkIyF8R3yf44xwOjkvqc9EGG3YIqzZHo="
       }
     },
     {
@@ -184,9 +208,9 @@
       "encryptedPayload": {
         "v": 1,
         "iter": 200000,
-        "salt": "D2cglkjpOBI1v/r3Cfb0xw==",
-        "iv": "5BjmAhQpcVzDaHPn",
-        "ct": "KrNpBcau9TvUz9POM8z0/ANab6rDFQrRzbuxgdt5X9Nyw1GQN+piVVXGWrMImxI5qzE/zg41n89oGZQmaeD2OxNlUdS5DgYo8qIVEztXmz5tJJ6MPr0K+68W36i6jIYJwToRjA=="
+        "salt": "leNGBguOOMdj5kPEIHW6Tw==",
+        "iv": "xkCGHgLRxsAs+niG",
+        "ct": "A64VTIz6WhFwwdYJ5QcdLANShFEQwexD20TI3iUzw+nBMjtGr6wrayhcLjo3lkHBkDeiZFTevNcC6oQwFbk4Qj3OBJ/DK+o1pRYvE7xYsjhBjS4gqONsrgxbMhEz3M4gdyWW7g=="
       }
     },
     {
@@ -204,9 +228,9 @@
       "encryptedPayload": {
         "v": 1,
         "iter": 200000,
-        "salt": "ujESoAVshdeDu903HeIPHQ==",
-        "iv": "AN7368/3rlcVh388",
-        "ct": "kbTeij+c22oCubq6+edo2llHBV4OcZ5SaDBCkIsk/IG8oZ7nmG8P6T88IN908jGLXl0aCR7iwpG92L5sM/c+6zjIIc773cPCIw=="
+        "salt": "TkpmiVn9uMsx+N7V20hH0w==",
+        "iv": "4orSChzBlFa0VMSg",
+        "ct": "8lpU2AfSk1TsNbOcfto4ScypiKRSz3R32KY/f+g1SX2Pna6luq5rIhpSmCeUT1qD/DHzbxxF5HA7fYuy7MwROJFiMlNgXtmGkA=="
       }
     },
     {
@@ -224,9 +248,9 @@
       "encryptedPayload": {
         "v": 1,
         "iter": 200000,
-        "salt": "DI8PGvYgZcsymC6nlq6XBg==",
-        "iv": "eCHcrYTnQCto45Jo",
-        "ct": "74BzbVvOVCVeKIZ/AypmHjdNOUgSAWB5qYaPIz2HOpYTC3gZwQtYTx1YIhOSJuX8fqCKHK6HrBRFkFBX6GiIwCqFnMw5hv/WWB3m+tcjU5vJvSMQ3cqSFsFxYTbzvWV2iaYEBoGvPnYS0BYPCyb2ofB1ECwiETvwFXU1iIRJBLjWiGU="
+        "salt": "CslRb1lR3yp/+LGwrkLtvQ==",
+        "iv": "YKisl3SWfoxpujN/",
+        "ct": "WGOOdNVGfkAXjoYuuHHnB3zeNV8MmhRvY0A2S66o5nG+uX0pYCrCeIbHoY0MWfQmf7LBygeL+i1IiW+GyR260c55j4mKMIHUAJxC0cSRFwPPqAPv2XgOZoJJqCdShWNK66SSpIOFAXDfrrwkUCqn/M5JpjZ1VlwOOpevTAVevhtboKU="
       }
     },
     {
@@ -244,9 +268,9 @@
       "encryptedPayload": {
         "v": 1,
         "iter": 200000,
-        "salt": "gQX3nIZf9GkhEWiCwHh1WQ==",
-        "iv": "lnlrRfZX8HIo7Llp",
-        "ct": "GAbXLNE5y2EdUDxUl4H4chUp+o+98kYUNYyJK5nRTzlXTckFyOf6PEKGvDfvPDs+5oof0RmnHyKK0Kyr98VYqn+uI7r/+BEwCjSMgV8Ml0yKW+WuC7tjv/U6w9iELpk="
+        "salt": "I4nVCna7XCDo4VfDo7G6+g==",
+        "iv": "mj8PG/M3DZ7xU7dr",
+        "ct": "vR+R1sCScN6ohqv5QC71t3u+ZA0dn3sxVX5EKUzZ98V5iTSygOnFI1QmqlScE984VOvx7OxAEAFjkWp6Oc6Wo+XS3nBnrh4uUojS49OXuFJAu6TOTnYE24GgC84AOLk="
       }
     }
   ]
