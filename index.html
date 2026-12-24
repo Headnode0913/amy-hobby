@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light" />
+  <title>Amy's Hobby Archive</title>
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <div class="brand-group">
+        <a href="./" class="brand-mark" aria-label="Amy's Hobby Archive 홈">
+          <img src="./favicon.svg" alt="" width="36" height="36" />
+        </a>
+        <div>
+          <h1 class="site-title">Amy's Hobby Archive</h1>
+          <p class="site-subtitle">에이미의 취미생활 포트폴리오</p>
+        </div>
+      </div>
+
+      <button id="lock-toggle-btn" class="lock-pill" type="button" aria-haspopup="dialog">
+        <span class="lock-pill-icon" aria-hidden="true">🔒</span>
+        <span class="lock-pill-label">잠금 해제</span>
+      </button>
+    </header>
+
+    <main>
+      <section class="controls" aria-label="필터 및 검색">
+        <div id="category-tabs" class="category-tabs" role="tablist" aria-label="카테고리"></div>
+
+        <div class="sub-controls">
+          <div id="visibility-tabs" class="segmented" role="group" aria-label="공개 여부 필터">
+            <button type="button" class="seg-btn active" data-visibility="all">전체</button>
+            <button type="button" class="seg-btn" data-visibility="public">공개</button>
+            <button type="button" class="seg-btn" data-visibility="private">보안</button>
+          </div>
+
+          <label class="search-box">
+            <svg class="search-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <circle cx="9" cy="9" r="5.75" stroke="currentColor" stroke-width="1.6" />
+              <path d="M13.5 13.5L17 17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+            </svg>
+            <input
+              id="search-input"
+              type="search"
+              placeholder="작품명, 설명, 태그 검색"
+              autocomplete="off"
+            />
+          </label>
+        </div>
+      </section>
+
+      <div id="crypto-warning" class="notice-banner" hidden>
+        이 페이지는 보안 복호화를 위해 <strong>https://</strong> 또는 <strong>http://localhost</strong> 환경이 필요합니다.
+      </div>
+
+      <section id="project-grid" class="project-grid" aria-live="polite"></section>
+
+      <div id="empty-state" class="empty-state" hidden>
+        <p class="empty-emoji" aria-hidden="true">🌸</p>
+        <p class="empty-title">조건에 맞는 작품이 없어요</p>
+        <button id="reset-filters-btn" type="button" class="btn-soft">필터 초기화</button>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <p id="footer-stats">불러오는 중...</p>
+      <p class="footer-note">보안 항목은 AES-256-GCM으로 암호화되어 저장됩니다.</p>
+    </footer>
+  </div>
+
+  <!-- PIN Unlock Modal -->
+  <div id="pin-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="pin-modal-title" hidden>
+    <div class="modal-card" id="pin-modal-card">
+      <button type="button" class="modal-close" data-close="pin-modal" aria-label="닫기">×</button>
+
+      <div id="pin-form-view">
+        <div class="modal-badge">🔒 보안 아카이브</div>
+        <h2 id="pin-modal-title" class="modal-title">비밀번호를 입력하세요</h2>
+        <p id="pin-modal-desc" class="modal-desc">보안 프로젝트의 주소와 정보는 비밀번호로 암호화되어 있습니다.</p>
+
+        <form id="pin-form" autocomplete="off">
+          <input
+            id="pin-input"
+            class="pin-input"
+            type="password"
+            inputmode="numeric"
+            maxlength="12"
+            placeholder="비밀번호"
+            aria-label="비밀번호"
+            required
+          />
+          <p id="pin-error" class="pin-error" role="alert" hidden></p>
+          <div class="modal-actions">
+            <button type="button" class="btn-ghost" data-close="pin-modal">취소</button>
+            <button id="pin-submit-btn" type="submit" class="btn-primary">잠금 해제</button>
+          </div>
+        </form>
+      </div>
+
+      <div id="pin-success-view" hidden>
+        <div class="modal-badge badge-unlocked">🔓 잠금 해제 완료</div>
+        <h2 id="unlock-title" class="modal-title"></h2>
+        <p id="unlock-desc" class="modal-desc">이제 이 세션 동안 모든 보안 작품을 바로 열 수 있습니다.</p>
+        <div class="modal-actions">
+          <button type="button" class="btn-ghost" data-close="pin-modal">닫기</button>
+          <a id="unlock-open-link" class="btn-primary" href="#" target="_blank" rel="noopener noreferrer">
+            페이지 열기 ↗
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Detail Modal (for local paths, notes, or URL + local path) -->
+  <div id="detail-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="detail-modal-title" hidden>
+    <div class="modal-card">
+      <button type="button" class="modal-close" data-close="detail-modal" aria-label="닫기">×</button>
+
+      <div class="detail-badges">
+        <span id="detail-category-badge" class="tag-pill"></span>
+        <span id="detail-status-badge" class="status-badge unlocked">🔓 해제됨</span>
+      </div>
+
+      <h2 id="detail-modal-title" class="modal-title"></h2>
+      <p id="detail-modal-summary" class="modal-desc"></p>
+
+      <div id="detail-fields" class="detail-fields"></div>
+
+      <div class="modal-actions">
+        <button type="button" class="btn-ghost" data-close="detail-modal">닫기</button>
+        <a id="detail-open-btn" class="btn-primary" href="#" target="_blank" rel="noopener noreferrer" hidden>
+          열기 ↗
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

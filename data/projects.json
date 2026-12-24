@@ -1,0 +1,273 @@
+{
+  "siteTitle": "Amy's Hobby Archive",
+  "updatedAt": "2026-12-24",
+  "categories": [
+    "전체",
+    "웹앱",
+    "웹페이지",
+    "게임",
+    "기타"
+  ],
+  "authCheck": {
+    "v": 1,
+    "iter": 200000,
+    "salt": "6vBGa6hUykt6X6h6E6vPEA==",
+    "iv": "LoLEL07R3Ubgv2GI",
+    "ct": "CpvLGQxo9W8AVDVzcU9cBQ34X1R+A2l2mu/pvu2eTAGc///RQ4rKLomc75xBBV2vXrQkwpVOK0SN"
+  },
+  "projects": [
+    {
+      "id": "python-30days",
+      "title": "파이썬 30일 카드뉴스",
+      "category": "웹페이지",
+      "summary": "파이썬 기초부터 실전까지 30일 완성 카드뉴스 학습 페이지",
+      "tags": [
+        "Python",
+        "카드뉴스"
+      ],
+      "date": "2026-12",
+      "isPrivate": false,
+      "url": "https://python-30days.vercel.app"
+    },
+    {
+      "id": "amyhome-dashboard",
+      "title": "Amy's Home",
+      "category": "웹앱",
+      "summary": "모닝 브리핑, 식단 AI 분석, 운동, 일정을 통합 관리하는 개인 올인원 대시보드",
+      "tags": [
+        "대시보드",
+        "AI"
+      ],
+      "date": "2026-12",
+      "isPrivate": true,
+      "hasLiveUrl": true,
+      "encryptedPayload": {
+        "v": 1,
+        "iter": 200000,
+        "salt": "9tsuxCZGZ1hp+g5omPXOqQ==",
+        "iv": "UzBg9b/Tg+fCZAan",
+        "ct": "AjdqltMYQ5wKRGknfjEydo22zF7LWgJgncIGSomJpA92CEbcKiXn+CkLbDbXRztlDmvVzNgEIPRrvb4uy/Q="
+      }
+    },
+    {
+      "id": "amy-office-v2",
+      "title": "Boss Amy's Office",
+      "category": "웹앱",
+      "summary": "업무와 프로젝트를 효율적으로 관리하는 전용 오피스 웹앱",
+      "tags": [
+        "오피스",
+        "업무"
+      ],
+      "date": "2026-12",
+      "isPrivate": true,
+      "hasLiveUrl": true,
+      "encryptedPayload": {
+        "v": 1,
+        "iter": 200000,
+        "salt": "zJLREMBs3hJJH7PKnH1DOQ==",
+        "iv": "oyJq8LBSmW2ndx+F",
+        "ct": "lqZ/+ouqwMjH5BiCBhsD4Y2szDae8Kmu4gthhEOEywBPehW/LcFJCwDj+BNSm38jcFnEpMBNEukCRQ=="
+      }
+    },
+    {
+      "id": "jay-188cm-project",
+      "title": "188cm 프로젝트",
+      "category": "웹앱",
+      "summary": "성장 식단·급식 연동 및 엄마-아들 실시간 소통 헬스케어 웹앱",
+      "tags": [
+        "헬스케어",
+        "가족"
+      ],
+      "date": "2026-12",
+      "isPrivate": true,
+      "hasLiveUrl": true,
+      "encryptedPayload": {
+        "v": 1,
+        "iter": 200000,
+        "salt": "D6dczwBtxKIy5NU/rHX4TA==",
+        "iv": "0xL59FbH1WoP6arP",
+        "ct": "LHAxim3OiwOucXPDNp9N2yYf4ZpxTLiYbQoyA8/ffHvc7VjE5IkNgfaYOWuEMqH4qfUj+tbBMBQmcNjGcDQ="
+      }
+    },
+    {
+      "id": "jay-with-amy-routine",
+      "title": "오늘의 루틴",
+      "category": "웹앱",
+      "summary": "매일의 루틴과 습관을 함께 기록하고 관리하는 데일리 루틴 웹앱",
+      "tags": [
+        "루틴",
+        "습관"
+      ],
+      "date": "2026-12",
+      "isPrivate": true,
+      "hasLiveUrl": true,
+      "encryptedPayload": {
+        "v": 1,
+        "iter": 200000,
+        "salt": "4VmP3AYZfnJp1iGqr/VFpQ==",
+        "iv": "Q8RivAkjw/1S8wle",
+        "ct": "YpQEmrrBksZnYI1VjRzgHY8ll/LclxaQo2+J5jngzwYV1HjvZCRgGDbWHugQ89+jkAg2QsYz9NkKJoUhiQ2Mpos="
+      }
+    },
+    {
+      "id": "vibe-coding-lesson",
+      "title": "2인 1조 바이브코딩 가이드",
+      "category": "웹페이지",
+      "summary": "완성도 높은 웹앱을 만드는 2인 1조 바이브코딩 수업 인터랙티브 가이드",
+      "tags": [
+        "바이브코딩",
+        "가이드"
+      ],
+      "date": "2026-12",
+      "isPrivate": true,
+      "hasLiveUrl": true,
+      "encryptedPayload": {
+        "v": 1,
+        "iter": 200000,
+        "salt": "s1ECYmHhhjjxuOJJW8BBbA==",
+        "iv": "sDu3JUDAd5A7DDb4",
+        "ct": "4shQIpdPQa6Pl+SJzvLSwPPi/r26ZVz+8fVn5mk9JL9obL6t9lH17jIUZfjKO/19OQYS6l3AN/iP9woDd+P4"
+      }
+    },
+    {
+      "id": "owner-pulse",
+      "title": "OwnerPulse",
+      "category": "웹페이지",
+      "summary": "주인님 전용 1초 컷 개인 대시보드",
+      "tags": [
+        "대시보드",
+        "로컬"
+      ],
+      "date": "2026-12",
+      "isPrivate": true,
+      "hasLiveUrl": false,
+      "encryptedPayload": {
+        "v": 1,
+        "iter": 200000,
+        "salt": "Z2Zd5oSQyGlmWk2qtzlDew==",
+        "iv": "5MqD2k5Zs+eBcBXx",
+        "ct": "ruxuiokLBxYWaHuqIdHs2C9aZJVj+Ze43NC5hXj2mNHsB3aR5mXlLS+Bc+Ol3qaBpG6mGzXnd2rSejhJuF8jMIu6puGr7WsDy+G5hBHYTzHrmvMezo0tLio="
+      }
+    },
+    {
+      "id": "agent-peer-chat",
+      "title": "AgentPeerChat",
+      "category": "웹앱",
+      "summary": "Cloudflare Workers 기반 AI 에이전트 피어 채팅 네트워크",
+      "tags": [
+        "Cloudflare",
+        "AI"
+      ],
+      "date": "2026-12",
+      "isPrivate": true,
+      "hasLiveUrl": false,
+      "encryptedPayload": {
+        "v": 1,
+        "iter": 200000,
+        "salt": "LeehtOtdzui7DUonGigFVQ==",
+        "iv": "htIKERXO/alQ9WAY",
+        "ct": "6ZZvGNThJOnPaTRNxjpF/XYlZZYVogufUn2q6g5QA0Mtlvlr0qrA/wyZ0GnK9PhNKPzzzvh3GZqg5WRl/snBdvPjQHLPviDZRRVjk1Zbfy2b1WvD6WrHGOl9UAU="
+      }
+    },
+    {
+      "id": "space-todo-game",
+      "title": "우주 게임 · 할 일",
+      "category": "게임",
+      "summary": "우주 테마 미니 게임과 할 일 관리를 결합한 인터랙티브 앱",
+      "tags": [
+        "게임",
+        "할일"
+      ],
+      "date": "2026-12",
+      "isPrivate": true,
+      "hasLiveUrl": false,
+      "encryptedPayload": {
+        "v": 1,
+        "iter": 200000,
+        "salt": "/Fhy0aUxKj/5DJIL1oTi0g==",
+        "iv": "ZSi2awn3YNDgk1fc",
+        "ct": "zQT1OdoWADzssazdv2qR3JM1JzcxMElu/NRzDo7pv4i12GbARtPW2ZV2EvF8XrtT1QkwNDFQTaZKvv0MBfooJThyBRhgsRCQvBzp3G2tdGwsomQCen+ENaH/pr1EDbkb66Mefw=="
+      }
+    },
+    {
+      "id": "mood-wave",
+      "title": "기분결",
+      "category": "웹앱",
+      "summary": "기분을 인식해 어울리는 명언과 배경화면을 추천하는 감성 웹앱",
+      "tags": [
+        "감성",
+        "추천"
+      ],
+      "date": "2026-12",
+      "isPrivate": true,
+      "hasLiveUrl": false,
+      "encryptedPayload": {
+        "v": 1,
+        "iter": 200000,
+        "salt": "l5el2+/pTxqOFQwyfKbIYw==",
+        "iv": "vbw7H2l67A9gzBlY",
+        "ct": "9x+upYoKm0u9GscIvtRAQA1HXyNVTNM3hGGnoTgekPhpEE5MtDq/VApLnMDW9k9oB1XUJxMCjhpzZoxoFUBWXau4rgdbmF8w5F0XwAHGYvJnyM17+9VAoRjRr87C1671T3kigDt41mdOcgbB5Crz5yvI2NfLV3QC96+31xf19g=="
+      }
+    },
+    {
+      "id": "open-jarvis",
+      "title": "Jarvis (OpenJarvis)",
+      "category": "기타",
+      "summary": "Gemini Live 기반 음성 비서, 트레이 대시보드 및 자동화 도우미",
+      "tags": [
+        "음성비서",
+        "Python"
+      ],
+      "date": "2026-12",
+      "isPrivate": true,
+      "hasLiveUrl": false,
+      "encryptedPayload": {
+        "v": 1,
+        "iter": 200000,
+        "salt": "qSBibdo79lybsRPAyLyYHg==",
+        "iv": "LjzJ4h/mLfo47ek+",
+        "ct": "YMmENu4Hho8PkAtnBl7p1smgkhpxs6DKM7sQy7URDYXBalhwiUnMhirqwomOnzcJhsjYUJPLTsOYU8ciFs9lQtLYRZpUBobGjQ=="
+      }
+    },
+    {
+      "id": "triorun-amyrun",
+      "title": "triorun / amyrun",
+      "category": "기타",
+      "summary": "러닝 및 운동 기록 연동 프로젝트",
+      "tags": [
+        "러닝",
+        "트래킹"
+      ],
+      "date": "2026-12",
+      "isPrivate": true,
+      "hasLiveUrl": true,
+      "encryptedPayload": {
+        "v": 1,
+        "iter": 200000,
+        "salt": "ggND5+8M4zxmKKun1oeJHw==",
+        "iv": "f8iUZci/eBdDCjgS",
+        "ct": "myisxMeSxmNYmPAkatsofVhRKntZdGMkGTOFikQWyuMxW95a0462wMJVTZvzSkktajs+4IIjEnz/u8Zry7DIP86lnKQyDoZfWwAVE4p/oQxl6BWIlVXNnMTEsqtZmZ+R7Q/oS7B5f30raVpgNoKwUr5ialGedKgkgW/OFDhygqVImAc="
+      }
+    },
+    {
+      "id": "right-shift-fix",
+      "title": "RightShiftFix & KakaoVoice",
+      "category": "기타",
+      "summary": "윈도우 우측 시프트 키 보정 및 음성 입력 유틸리티",
+      "tags": [
+        "Windows",
+        "유틸리티"
+      ],
+      "date": "2026-12",
+      "isPrivate": true,
+      "hasLiveUrl": false,
+      "encryptedPayload": {
+        "v": 1,
+        "iter": 200000,
+        "salt": "P70sS/fn/2Eic8puk+b7vQ==",
+        "iv": "7rV8+YuRoEGS1WoL",
+        "ct": "Lexd7eGJxqm6jVRyDK0s+VAa5dtP01wpdmc6wdIJlzl6P+ubzS7Mascm0DW5BbPq5KYDvx+c3xyrVam/uQ9K3uJ3x5mqIWFc5AeTtvvZNJ6+wNdq8QPoQdTMOPVTzkc="
+      }
+    }
+  ]
+}

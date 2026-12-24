@@ -1,0 +1,6 @@
+.env
+.env.*
+projects.source.json
+node_modules/
+.DS_Store
+Thumbs.db
