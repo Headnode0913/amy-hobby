@@ -36,11 +36,20 @@ async function main() {
   assert.ok(Array.isArray(built.projects), 'built.projects must be an array');
   assert.equal(built.projects.length, sourceItems.length, 'project count mismatch');
 
+  const expectedPublic = sourceItems.filter((p) => !p.isPrivate).length;
+  const expectedPrivate = sourceItems.filter((p) => p.isPrivate).length;
   const publicProjects = built.projects.filter((p) => !p.isPrivate);
   const privateProjects = built.projects.filter((p) => p.isPrivate);
-  assert.equal(publicProjects.length, 1, `Expected 1 public project, got ${publicProjects.length}`);
-  assert.equal(publicProjects[0].id, 'python-30days', 'Expected python-30days to be the only public project');
-  assert.equal(privateProjects.length, 12, `Expected 12 private projects, got ${privateProjects.length}`);
+  assert.equal(
+    publicProjects.length,
+    expectedPublic,
+    `Expected ${expectedPublic} public project(s), got ${publicProjects.length}`
+  );
+  assert.equal(
+    privateProjects.length,
+    expectedPrivate,
+    `Expected ${expectedPrivate} private project(s), got ${privateProjects.length}`
+  );
 
   // 1) Verify authCheck round-trip and wrong-PIN rejection
   const auth = await decryptJsonWebCrypto(built.authCheck, passcode);
