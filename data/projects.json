@@ -11,9 +11,9 @@
   "authCheck": {
     "v": 1,
     "iter": 200000,
-    "salt": "5aVSZ2odHFJynp2DBNghkA==",
-    "iv": "5b16LcOEm9xYkPQB",
-    "ct": "GgUliEiAQxFqRhko8oglJ60IEYC/xbQlmH5BfwZAh289Pb6fhSFcPfhoPUYe5jlKDBRDRK932uHx"
+    "salt": "4EUS/3vcDcwscx2t6itOxg==",
+    "iv": "i4LcpCRrtCl0q5Yv",
+    "ct": "jGI1E+0z0aD2KSEjo6WixTLb5z7vwP4t8GRGm/cYbmliknlWeRCMcU14QXYgDcaunGLVDD2VHwbc"
   },
   "projects": [
     {
@@ -44,9 +44,9 @@
       "encryptedPayload": {
         "v": 1,
         "iter": 200000,
-        "salt": "O5P6n6nICEJWhU/4Nm6T1g==",
-        "iv": "G7Y2v2SmBfeexK4y",
-        "ct": "+metY7eZGDDYexkWXMTYeXZkPFJt3HtJhZIXu6/g8FrV4VcIjnWGuexRzUj4caFhbaZAfvUMFmdpb6aQ0YA="
+        "salt": "ux0wAMS1+Ov9XhG+PYN84w==",
+        "iv": "tCunaP5XA4vxudjD",
+        "ct": "cjy+JUSZmeqgEokq104uzl6D2V2Na3AQ2/HbprXCNZb/kTNGmDggNOhF1Dilnwv010XatdGlJTFnbJLnjIY="
       }
     },
     {
@@ -64,9 +64,9 @@
       "encryptedPayload": {
         "v": 1,
         "iter": 200000,
-        "salt": "68OHSfJu7ywv8tQ57wwU+g==",
-        "iv": "c4eLxjQ7KU7t+/R9",
-        "ct": "3dr0YGa850HxFg9x4PEl54NkblCLsybJyZw0NNwfuwcUvChT85pIEAxI5gGWsv/cuyA0fw8PX8Agog=="
+        "salt": "hbjQPJncoO45/9WEGTCyIQ==",
+        "iv": "ty+ZA76TvPuoZB6h",
+        "ct": "KJsesl/XP/6N/1pj0Lvtn/BlUs2xLsPn1v1q5S4jRv/faCDIxrhDn1tdEJD0RO1/+Bas5DnfnfOc0g=="
       }
     },
     {
@@ -84,9 +84,9 @@
       "encryptedPayload": {
         "v": 1,
         "iter": 200000,
-        "salt": "Yi0UBk3H3myEyRBE9AwANA==",
-        "iv": "fGOt3kM0Y2Apuy9g",
-        "ct": "Suyy1clY1YYSuOTSTORGJV0bVTgzVRVioqFXxcOuOlpjxVIOOMouwhM1gmVBjOyJ0/SzQBkSJ7WLPyo5BVQ="
+        "salt": "gaDzkatJcPjO3G+yOKmUPg==",
+        "iv": "h756DuPCP7g4rJeW",
+        "ct": "pv136mHhu6KZqDpp+WH89FAB+diYYf0d+nZexFIUhJlQtSxU/ZxDHcB/yvtSM+Du3I/VL4H6/7ykWYhCriU="
       }
     },
     {
@@ -104,14 +104,14 @@
       "encryptedPayload": {
         "v": 1,
         "iter": 200000,
-        "salt": "RR3RqVOeQVKsQJYmeIZbkw==",
-        "iv": "acp9rgxkpKI4KR59",
-        "ct": "k2ZLCEH0ILyEqyefsn+oOwUn5OhMu7ECl0ez5JQlUQK3d1viqGnGwmyCIsQVOWtrVC1Nc7UlBfRir+tFrmZHTGQ="
+        "salt": "cpXcv7CFTqi1vCoDFb4a3A==",
+        "iv": "5DBeglMJZuTH5Vou",
+        "ct": "oxz7no7YdejIAUBWhFkXb3J0C4nIvCQgAk0OPjQEbPU5BZQm9h6zb8tD5L0qdneVz/hUY4yOS/kH0R40ac7Eu38="
       }
     },
     {
       "id": "vibe-coding-lesson",
-      "title": "2인 1조 바이브코딩 가이드",
+      "title": "Vibe Coding Guide",
       "category": "웹페이지",
       "summary": "완성도 높은 웹앱을 만드는 2인 1조 바이브코딩 수업 인터랙티브 가이드",
       "tags": [
@@ -124,9 +124,9 @@
       "encryptedPayload": {
         "v": 1,
         "iter": 200000,
-        "salt": "6CQvXf+N6FqQCDSYnyeHag==",
-        "iv": "iwyYTXs1SMJ0Kzef",
-        "ct": "BdO4aRy77H8dA7pwP4NAYOy1JjZYe38i0GQkcDAZXzNVkHdke1jAQrXgjX3x7RUhg8arl6XNgpEkgV+7HuoJ"
+        "salt": "JjPuIIbvkli927GnuM6vUw==",
+        "iv": "D+LOwaGO6dPfrjnc",
+        "ct": "OuzF2fvJA2O4dPPHr8Oqt/mVV2luVBHmWbfamuHHIcrPPEH6v9eeKKM3X2NvmoJphLUrtx74cIJmqClzaxa3"
       }
     },
     {
@@ -144,9 +144,9 @@
       "encryptedPayload": {
         "v": 1,
         "iter": 200000,
-        "salt": "/EQYHPuWw1k5d0SlZnZZmg==",
-        "iv": "wkbWqgGx0bZ9//7J",
-        "ct": "tfvCBK3Mssr0sz2fUkUsGZNJ3CfekQlEXGLYIp6LxmUd3bsOr8tXhIaRToViPnzLB88mVcq5wz0a1xueb78wXdTedNc+WWPpAcWcx6tbrv6lY7/wtopw51Q="
+        "salt": "/hzkQJPuc5fp3hR9VgoD+A==",
+        "iv": "nl0N3izgjj3lpnHp",
+        "ct": "lt9GrxaysvVGW27yKLzZaLcBSWnAsosvHaGotcRWwVv6+JGddItjPfWfujicWcrdZ9GCn6qXS9ECTnhwit8sl0DIWt72B2dZBj3KwzsnnG1RswdYsSxh1wc="
       }
     },
     {
@@ -164,9 +164,9 @@
       "encryptedPayload": {
         "v": 1,
         "iter": 200000,
-        "salt": "OdYWGuT+Uqr59n8nWOpSrA==",
-        "iv": "Xr6U7OhUiZB3X4/M",
-        "ct": "S+pBhrdIla8x4FPtQt2uc4RBUyYuCOnwft5pzO1LYMyzlT9j9UMa0WO4NREGwDFm3DGJAK5xdDDDpvL22KrSfSB4Ef8uGjDiv/vyE5dnfQ5EJKGVhnRNShLpC48="
+        "salt": "3LgY9dWHG9AKpkd4zMbDKQ==",
+        "iv": "GUIq5xnCKy0Ti+ZI",
+        "ct": "vpvXRKWqrqV9xprTmTIzbxgqXSX7NiQpIy/3MrDKW+bMtKCZCtCgjWsl3rorzvjx80DqA/ZkJy/Mggy8bt0Gugf1JUNqF04zYsc+9MxBAQj5vUaH5b+7xXPHL+M="
       }
     },
     {
@@ -184,9 +184,9 @@
       "encryptedPayload": {
         "v": 1,
         "iter": 200000,
-        "salt": "wDn1cYBRVefGabEXA7+rQw==",
-        "iv": "j9JGtTqV7W2GoO58",
-        "ct": "9BMYWcmmT/11wKb0qStXPYkywCeA1cOxKCefnFr4GKoMdAyX5Enol4V4w41fRvX9pEQI2+BfAWHPrN33DgMRN5J0SNf6aLONhF4THb2JaR8suqh00yE0xI75MLKIu8tbb1bjLA=="
+        "salt": "D2cglkjpOBI1v/r3Cfb0xw==",
+        "iv": "5BjmAhQpcVzDaHPn",
+        "ct": "KrNpBcau9TvUz9POM8z0/ANab6rDFQrRzbuxgdt5X9Nyw1GQN+piVVXGWrMImxI5qzE/zg41n89oGZQmaeD2OxNlUdS5DgYo8qIVEztXmz5tJJ6MPr0K+68W36i6jIYJwToRjA=="
       }
     },
     {
@@ -204,9 +204,9 @@
       "encryptedPayload": {
         "v": 1,
         "iter": 200000,
-        "salt": "XMkqV+ihGoJGtX8//Akdbg==",
-        "iv": "4VS+20s/pBvvS9Lp",
-        "ct": "3xT38UtyuiwiJieAjxPLaJCKVWBaBcwqC6NeIpAN0UUvjtHQku75J0BvSUv8jqH1NFaGyKEaP2gnMZyP36H4/4qqtvzxWYrRLg=="
+        "salt": "ujESoAVshdeDu903HeIPHQ==",
+        "iv": "AN7368/3rlcVh388",
+        "ct": "kbTeij+c22oCubq6+edo2llHBV4OcZ5SaDBCkIsk/IG8oZ7nmG8P6T88IN908jGLXl0aCR7iwpG92L5sM/c+6zjIIc773cPCIw=="
       }
     },
     {
@@ -224,9 +224,9 @@
       "encryptedPayload": {
         "v": 1,
         "iter": 200000,
-        "salt": "4Siq8DzrkxSItul2zc96Mw==",
-        "iv": "Ud34qfNX5ZtqlmNx",
-        "ct": "RI8rNh8E0PAAm5XoH1MweGpi7PlqQND7eAduoyOfLnFtEWiQWRz6fKXfFmFmMYD6e9OEY6UZxFjAb1mgq/mZbzwK1Iwh11gjQeO3K8ZfGAL3VXqHzpV9uMwnfiz0MqbqoR5ePeiL5eUWGXP7izRwaJJGLl62G0GKkUj/ejYQcLqc1iw="
+        "salt": "DI8PGvYgZcsymC6nlq6XBg==",
+        "iv": "eCHcrYTnQCto45Jo",
+        "ct": "74BzbVvOVCVeKIZ/AypmHjdNOUgSAWB5qYaPIz2HOpYTC3gZwQtYTx1YIhOSJuX8fqCKHK6HrBRFkFBX6GiIwCqFnMw5hv/WWB3m+tcjU5vJvSMQ3cqSFsFxYTbzvWV2iaYEBoGvPnYS0BYPCyb2ofB1ECwiETvwFXU1iIRJBLjWiGU="
       }
     },
     {
@@ -244,9 +244,9 @@
       "encryptedPayload": {
         "v": 1,
         "iter": 200000,
-        "salt": "hlg3AulwbjrDU3rO+i3ZOQ==",
-        "iv": "N13UDFro8ZSH6Hkw",
-        "ct": "R3FfBa7mtNnvR2qKwUVB5Ru1O+lglr6Qgdtja7VRoD+q+Oy+ixHVv3sQRAQ3ogeWtz7dCnxERrzwD9vQzyRLkYreXvNehSDEA14lpwI8wlqgpbka5jAqN3UgnGS7Cfg="
+        "salt": "gQX3nIZf9GkhEWiCwHh1WQ==",
+        "iv": "lnlrRfZX8HIo7Llp",
+        "ct": "GAbXLNE5y2EdUDxUl4H4chUp+o+98kYUNYyJK5nRTzlXTckFyOf6PEKGvDfvPDs+5oof0RmnHyKK0Kyr98VYqn+uI7r/+BEwCjSMgV8Ml0yKW+WuC7tjv/U6w9iELpk="
       }
     }
   ]
